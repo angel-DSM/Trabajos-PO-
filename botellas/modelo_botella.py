@@ -14,6 +14,6 @@ class Botella:
     def set_material(self, dato_material):
         return dato_material
     
-    def imprimir_datos(self, imprimir_datos):
+    def imprimir_datos(self):
         imprimir_datos = f"nombre del material {self.material} - capacidad es de {self.capacidad}"
         return imprimir_datos
